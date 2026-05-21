@@ -1,3 +1,4 @@
+import string  # phalanx-pilot/synthetic-violation: unused, expect F401
 #!/usr/bin/env python3
 """Update README release references to a specific tagged version."""
 
